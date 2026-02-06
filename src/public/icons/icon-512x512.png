@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="128" fill="url(#gradient)"/>
+  <defs>
+    <linearGradient id="gradient" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <!-- Heart icon -->
+  <path d="M256 420L230.4 396.8C172.8 345.6 134.4 311.2 134.4 268.8C134.4 235.2 160 209.6 193.6 209.6C214.4 209.6 234.4 220.8 244.8 237.6H267.2C277.6 220.8 297.6 209.6 318.4 209.6C352 209.6 377.6 235.2 377.6 268.8C377.6 311.2 339.2 345.6 281.6 396.8L256 420Z" fill="white" stroke="white" stroke-width="8" stroke-linejoin="round"/>
+  <!-- Outer circle -->
+  <circle cx="256" cy="256" r="180" stroke="white" stroke-width="12" fill="none" opacity="0.2"/>
+</svg>
